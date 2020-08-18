@@ -14,9 +14,9 @@ Welcome to the warrior wiki!
 
 ## FAQ
 
-Q: What's a warrior?
+Q: What's a warrior?  
 A: Your items and exp will always dropped although the game rule 'keepInventory' is true.
 
-Q: How about a sage?
+Q: How about a sage?  
 A: Do according to the server settings.
 
